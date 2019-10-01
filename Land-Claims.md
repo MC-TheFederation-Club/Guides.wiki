@@ -1,4 +1,4 @@
-A full guide for land claims.
+# A full guide for land claims.
 
  * Claim block accrual
  * Creating claims
